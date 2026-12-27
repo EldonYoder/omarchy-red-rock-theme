@@ -1,0 +1,37 @@
+# Red Rock • The Road into Red Rock
+mode = "dark"
+
+# Copper, dusk and worn leather
+accent = "#f5a465"
+selection = "#584154"
+muted = "#9b8179"
+
+# Boardwalk shadows
+background = "#231d22"
+dark_background = "#1c171b"
+darker_background = "#161216"
+lighter_background = "#342a30"
+
+# Parchment, sandstone and sun
+foreground = "#f3dfc7"
+dark_foreground = "#b1968b"
+light_foreground = "#f9e9d7"
+bright_foreground = "#fff4df"
+
+# Stagecoach, brass and desert colors
+red = "#f57564"
+yellow = "#f4c45f"
+orange = "#ee9157"
+green = "#b2c67b"
+cyan = "#75c8c5"
+blue = "#80b6f9"
+magenta = "#d994b6"
+brown = "#c18c65"
+
+# Bright colors
+bright_red = "#ff9780"
+bright_yellow = "#ffdc88"
+bright_green = "#d1e498"
+bright_cyan = "#97e3da"
+bright_blue = "#a5d3ff"
+bright_magenta = "#f5b1cc"
