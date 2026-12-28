@@ -1,5 +1,7 @@
 # Red Rock
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/red-rock)
+
 A dark [Omarchy](https://omarchy.org/) theme set in a frontier town on rodeo day. Copper borders and sandstone text pick up the light on the mesas. The stagecoach lends its red to the terminal, with cooler tones from the sky and turquoise fabric.
 
 ![Red Rock on Omarchy with Fastfetch, Neovim and btop open over The Road into Red Rock](preview.png)
@@ -10,7 +12,17 @@ A dark [Omarchy](https://omarchy.org/) theme set in a frontier town on rodeo day
 omarchy theme install https://github.com/EldonYoder/omarchy-red-rock-theme
 ```
 
-Once installed, select **Red Rock** in the theme picker with **Super + Ctrl + T**.
+To switch back to **Red Rock** later, press **Super + Ctrl + T** and select it in the theme picker.
+
+## Update
+
+If you installed Red Rock from GitHub, choose **Update → Extra Themes** in the Omarchy menu or run
+
+```sh
+omarchy theme update
+```
+
+This updates all themes installed from Git repositories. Select **Red Rock** again to load the new artwork.
 
 ## The Road into Red Rock
 
